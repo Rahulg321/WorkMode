@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work Mode - Options</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="options-container">
+    <div class="options-header">
+      <h1>Work Mode Settings</h1>
+      <div class="options-toggle-section">
+        <label class="toggle-label">
+          <input type="checkbox" id="workModeToggle" class="toggle-checkbox">
+          <span class="toggle-slider"></span>
+          <span class="toggle-text">Enable Work Mode</span>
+        </label>
+      </div>
+      <div class="options-toggle-section">
+        <label class="toggle-label">
+          <input type="checkbox" id="timeLimitModeToggle" class="toggle-checkbox">
+          <span class="toggle-slider"></span>
+          <span class="toggle-text">Enable Time Limit Mode</span>
+        </label>
+      </div>
+      <div id="timeLimitTimerSection" class="timer-section" style="display: none;">
+        <div class="timer-info">
+          <p class="timer-label">Time Remaining Today:</p>
+          <p class="timer-value" id="timerValue">--:--</p>
+          <button id="resetTimerBtn" class="btn btn-small btn-secondary">Reset Timer</button>
+        </div>
+      </div>
+    </div>
+    
+    <div class="options-content">
+      <div class="section">
+        <h2>Blocked Sites</h2>
+        <p class="section-description">Add websites to block when Work Mode is enabled.</p>
+        
+        <div class="add-site-section">
+          <input 
+            type="text" 
+            id="siteInput" 
+            class="site-input" 
+            placeholder="Enter domain (e.g., instagram.com)"
+          >
+          <button id="addSiteBtn" class="btn btn-primary">Add Site</button>
+        </div>
+        
+        <div id="errorMessage" class="error-message"></div>
+        
+        <ul id="sitesList" class="sites-list">
+          <!-- Sites will be dynamically added here -->
+        </ul>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="options.js"></script>
+</body>
+</html>

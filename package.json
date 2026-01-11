@@ -1,0 +1,16 @@
+{
+  "name": "work-mode",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "tsc && bun run build.ts",
+    "watch": "tsc --watch",
+    "clean": "rm -rf dist"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/chrome": "^0.0.268",
+    "typescript": "^5"
+  }
+}

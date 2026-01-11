@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work Mode</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="popup-container">
+    <div class="popup-header">
+      <h2>Work Mode</h2>
+      <div class="status-indicator" id="statusIndicator">
+        <span class="status-dot" id="statusDot"></span>
+        <span class="status-text" id="statusText">Off</span>
+      </div>
+    </div>
+    
+    <div class="popup-content">
+      <div class="toggle-section">
+        <label class="toggle-label">
+          <input type="checkbox" id="workModeToggle" class="toggle-checkbox">
+          <span class="toggle-slider"></span>
+          <span class="toggle-text">Enable Work Mode</span>
+        </label>
+      </div>
+      
+      <div class="toggle-section">
+        <label class="toggle-label">
+          <input type="checkbox" id="timeLimitModeToggle" class="toggle-checkbox">
+          <span class="toggle-slider"></span>
+          <span class="toggle-text">Enable Time Limit Mode</span>
+        </label>
+      </div>
+      
+      <div id="timeLimitTimer" class="timer-display" style="display: none;">
+        <p class="timer-label">Time Remaining:</p>
+        <p class="timer-value" id="timerValue">--:--</p>
+      </div>
+      
+      <div class="popup-stats">
+        <p class="stats-text">
+          <span id="blockedCount">0</span> sites blocked
+        </p>
+      </div>
+    </div>
+    
+    <div class="popup-footer">
+      <button id="optionsBtn" class="btn btn-link">Manage Sites</button>
+    </div>
+  </div>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
